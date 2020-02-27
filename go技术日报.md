@@ -1,7 +1,6 @@
-欢迎大家订阅
+## 欢迎大家订阅
+![](http://cdn.hanyajun.com/wechat.jpg)
 
-![公众号](http://cdn.hanyajun.com/yajunjinhua.png)
 
-
-![2020-02-27-21-08-47](http://cdn.hanyajun.com/2020-02-27-21-08-47.png)
+![2020-02-27-21-08-47](http://cdn.hanyajun.com/go_daily_news.png)
 
